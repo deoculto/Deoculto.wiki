@@ -4,4 +4,4 @@
 - [Backend](backend): Determina la administración de los datos almacenados.
 - [Frontend](frontend): Determina la presentación de la información.
 
-[Home]()
+[Home](/)
