@@ -15,6 +15,7 @@ Activar Entorno Virtual:
 $ cd Deoculto
 $ source bin/activate
 ```
+[Home](https://github.com/deoculto/Deoculto/wiki)
 
 Desactivar Entorno Virtual:
 ```
