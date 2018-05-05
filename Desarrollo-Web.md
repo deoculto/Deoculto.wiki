@@ -13,3 +13,7 @@ from flask import Flask, render_template, request
 app = Flask(__name__)
 ```
 Enrutamiento:
+
+[Back](https://github.com/deoculto/Deoculto/wiki/Development)
+
+[Home](https://github.com/deoculto/Deoculto/wiki)
