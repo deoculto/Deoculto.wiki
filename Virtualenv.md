@@ -17,6 +17,6 @@ Desactivar Entorno Virtual:
 ```
 $ deactivate
 ```
-[Back](https://github.com/deoculto/Deoculto/Development)
+[Back](https://github.com/deoculto/Deoculto/wiki/Development)
 
 [Home](https://github.com/deoculto/Deoculto/wiki)
