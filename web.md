@@ -1,1 +1,0 @@
-El desarrollo web se realiza sobre microframework Flask
