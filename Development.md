@@ -1,3 +1,7 @@
+Entorno Virtual:
+
+- [Virtual Environment](Virtualenv): Proporciona un área de trabajo estable para el desarollo.
+
 Áreas de Desarrollo:
 
 - [Web](Web_Development): Determina el comportamiendo de la aplicación web.
